@@ -1,16 +1,124 @@
-# React + Vite
+# 💼 Online Job Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Online Job Portal developed to help users explore job opportunities, register, and apply for jobs through an intuitive interface. This project was developed as a full-stack academic group project using modern web technologies.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+- User Registration
+- User Login
+- Browse Available Jobs
+- Search Job Listings
+- Apply for Jobs
+- Responsive User Interface
+- Multi-page Navigation
+- Client-side Form Validation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Frontend
+- React.js
+- JavaScript (ES6)
+- HTML5
+- Tailwind CSS
+
+### Backend
+- Node.js
+
+### Tools
+- VS Code
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```
+Online-Job-Portal/
+│── public/
+│── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── App.jsx
+│   └── main.jsx
+│── package.json
+│── vite.config.js
+│── README.md
+```
+
+---
+
+## 🚀 Getting Started
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Miral-Idrees/online-job-portal.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd online-job-portal
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the project
+
+```bash
+npm run dev
+```
+
+The application will start on:
+
+```
+http://localhost:5173
+```
+
+---
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Building reusable React components
+- Creating responsive web interfaces
+- Form validation
+- Component-based architecture
+- Team collaboration using Git/GitHub
+- Frontend and backend integration
+
+---
+
+## 🔮 Future Improvements
+
+- User Authentication
+- Recruiter Dashboard
+- Resume Upload
+- Advanced Job Filtering
+- Save Favorite Jobs
+
+---
+
+## 👨‍💻 Author
+
+**Miral Idrees Butt**
+
+Computer Engineering & Technology Student
+
+GitHub: https://github.com/YourUsername
+
+LinkedIn: https://linkedin.com/in/Miral-Idrees-Butt
+
+---
+
+⭐ If you found this project useful, consider giving it a star.
